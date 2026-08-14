@@ -12,4 +12,5 @@ Este é um aplicativo de perguntas e respostas (quiz) totalmente funcional onde 
 - ✅ Jogar novamente quantas vezes quiser
 
 ---
-
+### Preview
+![img-orijeto](https://github.com/ildem96/Web-App--Quiz/blob/main/animacao.gif?raw=true)
